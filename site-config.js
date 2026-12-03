@@ -1,1 +1,1 @@
-window.BRAINMACHINE_CATALOG = { teamId: "6D32C483B8C54114" };
+window.BRAINMACHINE_CATALOG = { teamId: "" };
